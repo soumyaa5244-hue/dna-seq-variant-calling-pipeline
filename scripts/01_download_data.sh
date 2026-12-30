@@ -15,7 +15,7 @@ or
 ## Extrat all the gz file in the folder
 gunzip*.gz
 
-STEP-2 QUALITY CONTROL WITH FastQC
+STEP-2 QUALITY CONTROL WITH FastQC 
 
 ## Install fastqc if not install
 ## sudo apt-get install fastqc
